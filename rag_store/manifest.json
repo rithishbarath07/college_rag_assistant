@@ -1,0 +1,8 @@
+{
+  "data_dir": "data",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "collection": "chunks",
+  "chunks": 74,
+  "max_chars": 900,
+  "overlap_chars": 160
+}

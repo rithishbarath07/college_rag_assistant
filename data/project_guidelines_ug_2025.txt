@@ -1,0 +1,46 @@
+================================================================================
+ALPHA INSTITUTE OF TECHNOLOGY (AIT)
+UNDERGRADUATE PROJECT WORK — GUIDELINES (B.TECH)
+Dean (R&D) | Version 2025 | Applicable to final-year projects from AY 2025–26
+================================================================================
+
+--------------------------------------------------------------------------------
+1. STRUCTURE
+--------------------------------------------------------------------------------
+B.Tech students typically complete:
+  • Mini-project (2nd year / 3rd year — as per curriculum)
+  • Major project (two phases in final year): Project Work I and Project Work II
+
+Each phase has continuous assessment and a review committee evaluation.
+
+--------------------------------------------------------------------------------
+2. TEAM SIZE & ROLES
+--------------------------------------------------------------------------------
+Major project teams: maximum 4 students unless HoD approves a smaller team for
+industry-sponsored projects requiring specialization.
+
+Each team must maintain a logbook (digital on LMS) with weekly entries signed by the
+internal guide.
+
+--------------------------------------------------------------------------------
+3. PLAGIARISM & ETHICS
+--------------------------------------------------------------------------------
+Source code and report text must be original or properly cited. Similarity checks may
+be run on reports. Projects involving human subjects or sensitive data require ethics
+clearance as per Institute policy.
+
+--------------------------------------------------------------------------------
+4. DELIVERABLES
+--------------------------------------------------------------------------------
+Interim report, final report (IEEE format template available on portal), working
+prototype, and demonstration in scheduled colloquium. Hardware projects must include
+safety checklist signed by the lab in-charge.
+
+--------------------------------------------------------------------------------
+5. CONTACT
+--------------------------------------------------------------------------------
+projects.ug@ait.edu
+
+================================================================================
+END OF EXCERPT
+================================================================================

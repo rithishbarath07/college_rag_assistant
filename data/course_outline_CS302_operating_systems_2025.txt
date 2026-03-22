@@ -1,0 +1,54 @@
+================================================================================
+ALPHA INSTITUTE OF TECHNOLOGY (AIT)
+DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING
+COURSE OUTLINE — CS302: OPERATING SYSTEMS
+Regulation: 2024 | Credits: 4 (3L + 1P) | Typically Even Semester | AY 2025–26
+Approved by BOS (CSE) on 2025-06-12
+================================================================================
+
+--------------------------------------------------------------------------------
+PREREQUISITES
+--------------------------------------------------------------------------------
+  • CS201 — Programming and Problem Solving
+  • CS250 — Computer Organization & Architecture (or equivalent)
+  • CS301 — Data Structures (may be corequisite in some sections — check timetable)
+
+Students should understand basic CPU–memory–I/O interaction, interrupts at conceptual
+level, and have strong programming skills for lab (C in Unix-like environment).
+
+--------------------------------------------------------------------------------
+OFFICIAL UNIT-WISE SYLLABUS (SUMMARY)
+--------------------------------------------------------------------------------
+
+UNIT I — INTRODUCTION
+Operating system goals; multiprogramming; system calls API; OS structure (monolithic,
+microkernel overview); processes vs threads (intro).
+
+UNIT II — PROCESS MANAGEMENT
+Process states; PCB; scheduling criteria; FCFS, SJF, RR, priority scheduling;
+inter-process communication (shared memory, message passing — overview).
+
+UNIT III — SYNCHRONIZATION & DEADLOCK
+Critical section; mutexes/semaphores; classical problems (producer–consumer, readers–
+writers); deadlock conditions; avoidance/detection basics (Banker’s overview).
+
+UNIT IV — MEMORY MANAGEMENT
+Paging; segmentation; virtual memory; page replacement (FIFO, LRU, OPT concepts);
+thrashing (intro).
+
+UNIT V — FILE SYSTEMS & I/O
+Directory structures; file allocation; free space; disk scheduling (FCFS, SCAN, C-SCAN);
+I/O software layers; protection basics.
+
+LAB COMPONENT: Shell scripting basics; process creation; simple scheduler simulation;
+experiments with pthreads / synchronization primitives as per lab manual.
+
+--------------------------------------------------------------------------------
+TEXTBOOKS / REFERENCES (INDICATIVE)
+--------------------------------------------------------------------------------
+[1] Silberschatz, Galagne, Gagne — Operating System Concepts (latest edition)
+[2] William Stallings — Operating Systems: Internals and Design Principles
+
+================================================================================
+END OF OUTLINE
+================================================================================

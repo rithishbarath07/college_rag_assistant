@@ -1,0 +1,66 @@
+================================================================================
+ALPHA INSTITUTE OF TECHNOLOGY (AIT)
+DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING
+COURSE OUTLINE — CS301: DATA STRUCTURES
+Regulation: 2024 | Credits: 4 (3L + 1P) | Odd / Even as offered | AY 2025–26
+Approved by BOS (CSE) on 2025-06-10
+================================================================================
+
+--------------------------------------------------------------------------------
+PREREQUISITES
+--------------------------------------------------------------------------------
+Prerequisite courses:
+  • CS201 — Programming and Problem Solving (C)
+  • MA102 — Discrete Mathematical Structures (or equivalent)
+
+Students are expected to be comfortable with: basic programming (loops, functions,
+pointers in C), algorithmic complexity intuition O(n), O(log n), and set/logic notation.
+Prior exposure to simple sorting and searching is helpful but will be reviewed in week 1.
+
+--------------------------------------------------------------------------------
+COURSE OUTCOMES (COs) — SUMMARY
+--------------------------------------------------------------------------------
+Upon completion, students should be able to:
+  CO1: Implement and analyze fundamental data structures (arrays, lists, stacks, queues).
+  CO2: Apply trees and heaps to solve search and priority problems.
+  CO3: Understand graph representations and basic traversal algorithms.
+  CO4: Choose appropriate structures for application-level problem solving.
+
+--------------------------------------------------------------------------------
+UNIT I — INTRODUCTION & LINEAR STRUCTURES
+--------------------------------------------------------------------------------
+Review of complexity; arrays and dynamic arrays; singly and doubly linked lists;
+cursor-based lists; stacks and queues; applications: expression parsing, scheduling.
+
+--------------------------------------------------------------------------------
+UNIT II — TREES
+--------------------------------------------------------------------------------
+Binary trees; traversals; BST; balancing motivation; heaps; priority queues; disjoint sets
+(introduction).
+
+--------------------------------------------------------------------------------
+UNIT III — HASHING & SEARCH
+--------------------------------------------------------------------------------
+Hash functions; collision resolution; load factor; comparison with balanced search
+structures (overview).
+
+--------------------------------------------------------------------------------
+UNIT IV — GRAPHS
+--------------------------------------------------------------------------------
+Representations; BFS/DFS; shortest path (Dijkstra overview); MST (Kruskal/Prim concepts).
+
+--------------------------------------------------------------------------------
+UNIT V — LAB COMPONENT (INTEGRATED)
+--------------------------------------------------------------------------------
+Implementation assignments in C/C++: linked lists, stacks/queues, BST operations,
+graph BFS/DFS.
+
+--------------------------------------------------------------------------------
+TEXTBOOKS / REFERENCES (INDICATIVE)
+--------------------------------------------------------------------------------
+[1] Cormen et al., Introduction to Algorithms (selected chapters)
+[2] Goodrich & Tamassia, Data Structures and Algorithms in C++
+
+================================================================================
+END OF OUTLINE
+================================================================================

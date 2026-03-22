@@ -1,0 +1,25 @@
+================================================================================
+ALPHA INSTITUTE OF TECHNOLOGY (AIT)
+STUDENT PORTAL — FREQUENTLY ASKED QUESTIONS (FAQ)
+Information Technology Services | Last reviewed: 2025-07-12
+================================================================================
+
+Q1. I forgot my portal password. What should I do?
+A: Use “Forgot password” on the login page. A reset link is sent to your official
+@ait.edu email. If your mailbox is locked, contact IT helpdesk with your student ID.
+
+Q2. Where do I see my attendance percentage?
+A: LMS → Courses → Attendance tab. Provisional percentages are updated weekly; final
+closure is before hall ticket generation.
+
+Q3. How do I apply for scholarships?
+A: Portal → Scholarships → choose scheme → upload documents before the deadline shown.
+See the Scholarships booklet for eligibility (e.g., MCM for second-year students).
+
+Q4. The fee payment succeeded but the portal still shows “due.” What do I do?
+A: Wait 24–48 hours for bank reconciliation. If status does not update, email
+accounts@ait.edu with transaction reference and screenshot.
+
+================================================================================
+END OF FAQ
+================================================================================

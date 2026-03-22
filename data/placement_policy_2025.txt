@@ -1,0 +1,76 @@
+================================================================================
+ALPHA INSTITUTE OF TECHNOLOGY (AIT)
+PLACEMENT & CAREER SERVICES POLICY — 2025
+Version: 2025 | Placement & Training Cell | Last updated: 2025-06-20
+================================================================================
+
+This document defines eligibility and participation rules for on-campus recruitment,
+internship facilitation, and related activities. Company-specific criteria may be
+stricter; when in doubt, follow the company briefing document for that drive.
+
+--------------------------------------------------------------------------------
+1. REGISTRATION & CGPA
+--------------------------------------------------------------------------------
+1.1 Pre-final and final-year B.Tech students may register for the placement portal
+after completing the mandatory pre-placement training (PPT) modules announced each year.
+
+1.2 Minimum CGPA: Students must have a cumulative grade point average (CGPA) of at
+least 6.0 on a 10-point scale at the time of registering for a placement season,
+unless a higher threshold is specified for a particular company.
+
+1.3 Active backlogs: Students may have at most ONE active backlog (arrears) in
+credit courses at the time of registering for most placement drives. Students with
+more than one active backlog are NOT eligible to participate in pooled campus drives
+conducted through the Placement Cell until they clear excess backlogs.
+
+1.4 Cleared backlog: A course is not counted as an active backlog once the student
+has passed the course in the official result; carry-forward of “F” grades cleared in
+supplementary exams counts as cleared for eligibility if the result is published before
+the company’s cutoff date.
+
+--------------------------------------------------------------------------------
+2. COMPANY-SPECIFIC RULES (OVERRIDE)
+--------------------------------------------------------------------------------
+Recruiting organizations may require zero backlogs, minimum CGPA 7.0 or 7.5, no gaps
+in education, or specific branch combinations. Such company-specific rules OVERRIDE
+the general Institute policy in section 1 for that drive only.
+
+Students must upload updated transcripts and declare backlog status honestly.
+Misrepresentation leads to permanent debarment from campus recruitment.
+
+--------------------------------------------------------------------------------
+3. ATTENDANCE DURING PLACEMENT ACTIVITIES
+--------------------------------------------------------------------------------
+Pre-placement talks, assessments, and interviews are part of professional training.
+Students must inform course instructors in advance if they miss classes for verified
+drives; makeup attendance is not automatic and follows the handbook rules.
+
+--------------------------------------------------------------------------------
+4. OFFER POLICY & MULTIPLE OFFERS
+--------------------------------------------------------------------------------
+4.1 Dream / Super-dream categories (if enabled in a season) are announced before
+registration. Students may accept one full-time offer as per the category rules
+published on the portal.
+
+4.2 Once a student accepts an offer through the Placement Cell’s official acceptance
+workflow, withdrawal is not permitted except in cases approved by the Placement
+Advisory Committee (medical incapacity, etc.).
+
+--------------------------------------------------------------------------------
+5. INTERNSHIP — DOCUMENTS & APPROVAL (SUMMARY)
+--------------------------------------------------------------------------------
+For summer / semester internship credit or Institute-supported internship:
+  • Offer letter on company letterhead with clearly stated duration and supervisor.
+  • Parent / guardian consent form (minor students as per policy).
+  • Undertaking for safety and insurance as per the Internship Guidelines document.
+  • Approval from faculty advisor and HoD before joining (see internship_guidelines_2025).
+
+--------------------------------------------------------------------------------
+6. GRIEVANCE
+--------------------------------------------------------------------------------
+Email: placement.grievance@ait.edu with student ID, program, and factual description.
+Appeals are reviewed within ten working days.
+
+================================================================================
+END OF POLICY EXCERPT
+================================================================================
